@@ -12,8 +12,12 @@ Q-values are estimated by an independent critic network built on a multi-head se
 # Installation
 To run the code, ensure you have the following prerequisites installed:
 
-1.Python 3.x
-2.PyTorch
-3.OpenAI Gym
-4.EMP2
-5.NumPy
+1.Python 3.x  
+2.PyTorch  
+3.OpenAI Gym  
+4.EMP2  
+5.NumPy  
+
+You can install the dependencies using the following command:
+
+  pip install torch
