@@ -20,4 +20,8 @@ To run the code, ensure you have the following prerequisites installed:
 
 You can install the dependencies using the following command:
 
-  pip install torch
+```bash
+pip install torch
+pip install openai
+pip install numpy
+```
