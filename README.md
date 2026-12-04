@@ -25,3 +25,11 @@ pip install torch
 pip install openai
 pip install numpy
 ```
+# How to Use
+To train the TQPER agent, simply run the provided script.
+```bash
+python TQPER.py
+```
+
+# Acknowledgements
+The PER memory used in this implementation is based on [Prioritized Experience Replay](https://github.com/rlcode/per)
